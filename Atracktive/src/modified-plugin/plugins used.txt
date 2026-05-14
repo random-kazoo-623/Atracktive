@@ -1,0 +1,7 @@
+Capacitor Plugins used:
+@capacitor-community/sqlite@8.1.0
+@capacitor/filesystem@8.1.2
+@odion-cloud/capacitor-mediastore@1.0.21 --MODIFIED
+
+External Java Library used (for the modified mediastore plugin)
+jaudiotags

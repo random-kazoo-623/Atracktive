@@ -1,0 +1,53 @@
+/* For information on how to create your own theme, please refer to:
+http://ionicframework.com/docs/theming/ */
+.ion-color-dark {
+    --ion-background-color: rgb(34, 36, 40);
+    color: white;
+}
+
+.ion-color-light {
+    --ion-background-color: rgb(244, 245, 248);
+    color: black;
+}
+
+/* sacrificing 2 marks for absolute minimal aesthetics 🔥 */
+.song_container {
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 1px;
+}
+
+.seek_bar_wrapper {
+    min-width: 100%;
+    background-color: rgba(119, 119, 119, 0.781);
+    height: 5px;
+    border-radius: 30px;
+}
+
+.seek_bar {
+    text-align: center;
+    width: 0px;
+    height: 5px;
+    background-color: rgb(24, 128, 3);
+    border-radius: 30px;
+}
+
+IonCardTitle {
+    font-size: 1.5rem;
+}
+
+IonCard {
+    color: white;
+}
+
+/* There're no built-in margin auto classes :( */
+.margin_auto {
+    margin: auto;
+}
+IonImg {
+    width: 400px;
+    height: 400px;
+}
+
+h3, h4, h5, IonLabel {
+ text-transform: none;
+}

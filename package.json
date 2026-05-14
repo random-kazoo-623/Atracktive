@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@capacitor/filesystem": "^8.1.2",
+    "@odion-cloud/capacitor-mediastore": "^1.0.21"
+  }
+}

@@ -1,0 +1,49 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+Atracktive/node_modules
+/.pnp
+.pnp.js
+
+# testing
+Atracktive/coverage
+
+# production
+Atracktive/dist
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+/.nx
+/.nx/cache
+Atracktive/.vscode/
+/.vscode/
+!/.vscode/extensions.json
+.idea
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Optional eslint cache
+.eslintcache
+
+# capacitor + ionic (Auto generated files)
+
+Atracktive/android/
+Atracktive/cypress/
+Atracktive/.browserlistrc
+capacitor.config.ts
+cypress.config.ts
+Atracktive/eslint.config.ts
+index.html
+ionic.config.json
+package-lock.json
+tsconfig.node.json
+vite.config.ts
+
+# other stuff
